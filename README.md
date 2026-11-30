@@ -357,7 +357,7 @@ The demonstration video will explain:
 - Python implementation and analysis workflow.
 - Results, visualizations, and key findings.
 
-Video link: **[Add the publicly accessible demonstration video link here after recording and uploading it.]**
+Video link: **[https://drive.google.com/file/d/12hxHD_BtpUqz2B3g-wuml338BIyBvDF8/view?usp=drivesdk]**
 
 ---
 
@@ -385,3 +385,5 @@ The research paper submitted with this project is:
 https://colab.research.google.com/drive/1B1PRp_vGK4s0UtnpgFympq_rsDRhGA4y?usp=sharing
 
 ## 15. Video Link
+
+https://drive.google.com/file/d/12hxHD_BtpUqz2B3g-wuml338BIyBvDF8/view?usp=drivesdk
