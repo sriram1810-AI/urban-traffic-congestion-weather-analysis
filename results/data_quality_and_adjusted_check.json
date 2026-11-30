@@ -1,0 +1,112 @@
+{
+  "data_quality": {
+    "total_readings": 7094304,
+    "zero_readings": 575302,
+    "zero_readings_pct": 8.109350825676486,
+    "timestamps_total": 34272,
+    "timestamps_all_sensors_zero": 2148,
+    "timestamps_all_sensors_zero_pct": 6.26750700280112,
+    "per_sensor_zero_pct_min": 6.26750700280112,
+    "per_sensor_zero_pct_max": 20.10387488328665,
+    "max_speed_mph": 70.0,
+    "weather_hours": 2856,
+    "hours_without_valid_traffic": 138,
+    "hours_without_valid_traffic_that_were_rainy": 0,
+    "hours_analysed": 2718,
+    "rainy_hours_analysed": 106,
+    "dry_hours_analysed": 2612
+  },
+  "rain_composition": {
+    "rainy_share_on_weekdays_pct": 56.60377358490566,
+    "dry_share_on_weekdays_pct": 72.5114854517611,
+    "rainy_hours_in_weekday_morning_peak_07_09": 12,
+    "rainy_hours_in_weekday_evening_peak_16_19": 2
+  },
+  "hour_matched_rain_vs_dry": {
+    "strata_used": 45,
+    "rainy_hours_covered": 106,
+    "weighted_mean_speed_diff_mph": -1.4947536062248044,
+    "weighted_mean_congestion_diff_pct_points": -0.43063198153772314,
+    "strata_with_lower_speed_in_rain": 36
+  },
+  "spearman_after_hour_adjustment": {
+    "temperature_c": {
+      "rho_speed": -0.02247507341832191,
+      "p_speed": 0.2414644051799423,
+      "rho_congestion": 0.0009529760476309707,
+      "p_congestion": 0.960393307357547,
+      "n": 2718
+    },
+    "relative_humidity_pct": {
+      "rho_speed": -0.03140182450955959,
+      "p_speed": 0.10167913344104135,
+      "rho_congestion": 0.03430308221503058,
+      "p_congestion": 0.07376381165844698,
+      "n": 2718
+    },
+    "dew_point_c": {
+      "rho_speed": -0.09184597389531679,
+      "p_speed": 1.6164234034114015e-06,
+      "rho_congestion": 0.0669641744821101,
+      "p_congestion": 0.00047681238650299813,
+      "n": 2718
+    },
+    "precipitation_mm": {
+      "rho_speed": -0.09712666856104198,
+      "p_speed": 3.909471549481613e-07,
+      "rho_congestion": -0.0010596522447461464,
+      "p_congestion": 0.9559640069858203,
+      "n": 2718
+    },
+    "wind_speed_kmh": {
+      "rho_speed": 0.003155226563461361,
+      "p_speed": 0.8693999557019476,
+      "rho_congestion": -0.046079396045865056,
+      "p_congestion": 0.016283671990561285,
+      "n": 2718
+    },
+    "pressure_hpa": {
+      "rho_speed": 0.10982378558492326,
+      "p_speed": 9.448735540221082e-09,
+      "rho_congestion": -0.063624255948145,
+      "p_congestion": 0.0009038830844927663,
+      "n": 2718
+    },
+    "cloud_cover_pct": {
+      "rho_speed": 0.012975824678204241,
+      "p_speed": 0.4989107148294475,
+      "rho_congestion": -0.03162852327668354,
+      "p_congestion": 0.09923179642049508,
+      "n": 2718
+    }
+  },
+  "note": "Descriptive checks only. Hourly values are temporally dependent; p-values are not independent-sample evidence.",
+  "sensitivity_excluding_outage_days": {
+    "outage_days_gt30pct_zero": [
+      "2012-03-26",
+      "2012-03-27",
+      "2012-04-08",
+      "2012-04-09",
+      "2012-04-25",
+      "2012-06-01",
+      "2012-06-09",
+      "2012-06-16",
+      "2012-06-17",
+      "2012-06-18"
+    ],
+    "weekday_morning_peak": {
+      "mean_speed_mph": 51.995746845298385,
+      "congestion_pct": 22.04653813966675
+    },
+    "weekday_evening_peak": {
+      "mean_speed_mph": 50.70862216699635,
+      "congestion_pct": 25.635640427043068
+    },
+    "weekday_off_peak": {
+      "mean_speed_mph": 61.19998558885434,
+      "congestion_pct": 0.6168387126465433
+    },
+    "top10_hotspots_unchanged": true,
+    "sensor_771667_congestion_pct_excluding_outage_days": 74.54907822620828
+  }
+}

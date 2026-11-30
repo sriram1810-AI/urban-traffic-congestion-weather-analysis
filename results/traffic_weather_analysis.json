@@ -1,0 +1,76 @@
+{
+  "analysis_type": "descriptive observational association; no predictive model or causal inference",
+  "traffic_hourly_rows": 2856,
+  "weather_hourly_rows": 2856,
+  "matched_hourly_rows": 2856,
+  "matched_start": "2012-03-01 00:00:00",
+  "matched_end": "2012-06-27 23:00:00",
+  "traffic_aggregation": "Mean of valid sensor readings per hour across the 207 METR-LA sensors",
+  "congestion_definition": "Valid sensor readings below 35.0 mph",
+  "rain_vs_dry": {
+    "rainy_hours": 106,
+    "dry_hours": 2612,
+    "rainy_mean_speed_mph": 57.87547339332563,
+    "dry_mean_speed_mph": 58.47454014055109,
+    "difference_rainy_minus_dry_mph": -0.5990667472254643,
+    "rainy_mean_congestion_share_pct": 7.2800650549049735,
+    "dry_mean_congestion_share_pct": 9.081219241647174
+  },
+  "spearman_associations": {
+    "temperature_c": {
+      "spearman_weather_vs_mean_speed_rho": -0.3969641891187996,
+      "p_value_speed": 2.8370630387682887e-103,
+      "spearman_weather_vs_congestion_rho": 0.5533216129930197,
+      "p_value_congestion": 7.373685045010952e-218,
+      "n_hours": 2718
+    },
+    "relative_humidity_pct": {
+      "spearman_weather_vs_mean_speed_rho": 0.3575154594208352,
+      "p_value_speed": 9.451395284937141e-83,
+      "spearman_weather_vs_congestion_rho": -0.5294817780978741,
+      "p_value_congestion": 2.695624986813031e-196,
+      "n_hours": 2718
+    },
+    "dew_point_c": {
+      "spearman_weather_vs_mean_speed_rho": 0.01561859921492673,
+      "p_value_speed": 0.4156781590934496,
+      "spearman_weather_vs_congestion_rho": -0.02977231472268701,
+      "p_value_congestion": 0.12071176380174303,
+      "n_hours": 2718
+    },
+    "precipitation_mm": {
+      "spearman_weather_vs_mean_speed_rho": -0.03705842522326569,
+      "p_value_speed": 0.05338479870006546,
+      "spearman_weather_vs_congestion_rho": 0.006530495635036697,
+      "p_value_congestion": 0.7336225146499432,
+      "n_hours": 2718
+    },
+    "wind_speed_kmh": {
+      "spearman_weather_vs_mean_speed_rho": -0.39467081943401633,
+      "p_value_speed": 5.30924686024481e-102,
+      "spearman_weather_vs_congestion_rho": 0.5302780505141133,
+      "p_value_congestion": 5.470646415531478e-197,
+      "n_hours": 2718
+    },
+    "pressure_hpa": {
+      "spearman_weather_vs_mean_speed_rho": 0.08253171895912424,
+      "p_value_speed": 1.6465038747911298e-05,
+      "spearman_weather_vs_congestion_rho": -0.06256056064583448,
+      "p_value_congestion": 0.001101398642060866,
+      "n_hours": 2718
+    },
+    "cloud_cover_pct": {
+      "spearman_weather_vs_mean_speed_rho": -0.020129957268587757,
+      "p_value_speed": 0.2941377905140834,
+      "spearman_weather_vs_congestion_rho": -0.12172566756049426,
+      "p_value_congestion": 1.9292619253860356e-10,
+      "n_hours": 2718
+    }
+  },
+  "caveats": [
+    "Weather is one gridded reanalysis point, not sensor-specific road weather.",
+    "Hourly observations are temporally dependent; p-values are descriptive and should not be interpreted as independent-sample causal evidence.",
+    "Traffic and weather timestamps are naive local-clock values; merge is exact by local clock hour.",
+    "Associations do not establish that weather causes traffic congestion."
+  ]
+}

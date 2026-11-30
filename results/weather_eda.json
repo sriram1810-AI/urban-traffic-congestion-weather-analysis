@@ -1,0 +1,118 @@
+{
+  "dataset": "Open-Meteo Historical Weather API (ERA5 reanalysis)",
+  "rows": 2856,
+  "start": "2012-03-01 00:00:00",
+  "end": "2012-06-27 23:00:00",
+  "columns": [
+    "temperature_c",
+    "relative_humidity_pct",
+    "dew_point_c",
+    "precipitation_mm",
+    "wind_speed_kmh",
+    "wind_direction_deg",
+    "pressure_hpa",
+    "cloud_cover_pct"
+  ],
+  "missing_values": {
+    "temperature_c": 0,
+    "relative_humidity_pct": 0,
+    "dew_point_c": 0,
+    "precipitation_mm": 0,
+    "wind_speed_kmh": 0,
+    "wind_direction_deg": 0,
+    "pressure_hpa": 0,
+    "cloud_cover_pct": 0
+  },
+  "descriptive_statistics": {
+    "temperature_c": {
+      "count": 2856.0,
+      "mean": 17.1785,
+      "std": 6.2211,
+      "min": 3.9,
+      "25%": 12.5,
+      "50%": 16.4,
+      "75%": 22.1,
+      "max": 33.3
+    },
+    "relative_humidity_pct": {
+      "count": 2856.0,
+      "mean": 60.8368,
+      "std": 23.346,
+      "min": 6.0,
+      "25%": 42.0,
+      "50%": 63.0,
+      "75%": 82.0,
+      "max": 99.0
+    },
+    "dew_point_c": {
+      "count": 2856.0,
+      "mean": 8.0167,
+      "std": 5.404,
+      "min": -16.4,
+      "25%": 6.6,
+      "50%": 9.8,
+      "75%": 11.5,
+      "max": 15.3
+    },
+    "precipitation_mm": {
+      "count": 2856.0,
+      "mean": 0.0375,
+      "std": 0.3163,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 6.3
+    },
+    "wind_speed_kmh": {
+      "count": 2856.0,
+      "mean": 7.1661,
+      "std": 4.1583,
+      "min": 0.0,
+      "25%": 3.9,
+      "50%": 6.4,
+      "75%": 10.1,
+      "max": 29.2
+    },
+    "wind_direction_deg": {
+      "count": 2856.0,
+      "mean": 181.5798,
+      "std": 65.7625,
+      "min": 2.0,
+      "25%": 145.0,
+      "50%": 196.0,
+      "75%": 225.0,
+      "max": 360.0
+    },
+    "pressure_hpa": {
+      "count": 2856.0,
+      "mean": 1013.8772,
+      "std": 3.5589,
+      "min": 1003.6,
+      "25%": 1011.3,
+      "50%": 1013.7,
+      "75%": 1016.2,
+      "max": 1024.8
+    },
+    "cloud_cover_pct": {
+      "count": 2856.0,
+      "mean": 31.0091,
+      "std": 34.7021,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 15.0,
+      "75%": 53.0,
+      "max": 100.0
+    }
+  },
+  "rainy_hours": 106,
+  "dry_hours": 2750,
+  "total_precipitation_mm": 107.1,
+  "location": {
+    "latitude": 34.059753,
+    "longitude": -118.2375,
+    "elevation_m": 91,
+    "timezone": "America/Los_Angeles"
+  },
+  "interpretation": "Single-point gridded reanalysis; not direct observations at each traffic sensor."
+}
